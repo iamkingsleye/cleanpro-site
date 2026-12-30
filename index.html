@@ -25,16 +25,24 @@
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "77 Camden Street Lower",
-    "addressLocality": "Dublin City Centre, Dublin 2",
+    "addressLocality": "Dublin 2",
     "addressCountry": "IE"
   },
   "areaServed": { "@type": "City", "name": "Dublin" },
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-    "opens": "08:00",
-    "closes": "18:00"
-  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "08:00",
+      "closes": "21:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "12:00",
+      "closes": "20:00"
+    }
+  ],
   "priceRange": "€€",
   "knowsAbout": ["office cleaning","commercial cleaning","retail cleaning","medical facility cleaning","school cleaning","Airbnb cleaning"]
 }
@@ -317,7 +325,7 @@
         <a href="#quote" class="btn btn-dark">Get a home cleaning quote</a>
       </div>
     </div>
-    <table class="prices"><caption>One-off deep clean</caption><tbody><tr><th scope="row">Studio apartment</th><td>from €140</td></tr><tr><th scope="row">1 bedroom</th><td>from €200</td></tr><tr><th scope="row">2 bedrooms</th><td>from €240</td></tr><tr><th scope="row">3 bedrooms</th><td>from €295</td></tr><tr><th scope="row">4 bedrooms</th><td>from €375</td></tr><tr><th scope="row">5 bedrooms or more</th><td>Ask for a quote</td></tr></tbody></table>
+    <table class="prices"><caption>One-off deep clean, VAT included</caption><tbody><tr><th scope="row">Studio apartment</th><td>from €140</td></tr><tr><th scope="row">1 bedroom</th><td>from €200</td></tr><tr><th scope="row">2 bedrooms</th><td>from €240</td></tr><tr><th scope="row">3 bedrooms</th><td>from €295</td></tr><tr><th scope="row">4 bedrooms</th><td>from €375</td></tr><tr><th scope="row">5 bedrooms or more</th><td>Ask for a quote</td></tr></tbody></table>
   </div>
 </section>
 
@@ -330,7 +338,7 @@
       <ul class="quote-list">
         <li>✓ Response within one business day</li>
         <li>✓ Businesses: quote by video or photos, or a free site visit</li>
-        <li>✓ Homes: send photos for a faster quote and €15 off your first clean</li>
+        <li>✓ Homes: send photos for a faster quote and €15 off your first clean (not after builders cleans)</li>
         <li>✓ Pricing based on your actual scope, not a flat rate</li>
         <li>✓ Insurance certificate and references supplied with every quote</li>
       </ul>
@@ -392,7 +400,7 @@
         <div>
           <label for="q-photos">Add photos (optional, up to 6)</label>
           <input id="q-photos" name="attachment" type="file" accept="image/*" multiple>
-          <p class="photo-note">Businesses can get a quote without a walk-through. Homes get a faster quote and €15 off the first clean. Please keep people and valuables out of the shot.</p>
+          <p class="photo-note">Businesses can get a quote without a walk-through. Homes get a faster quote and €15 off the first clean, except after builders cleans. Please keep people and valuables out of the shot.</p>
           <p class="photo-status" role="status"></p>
         </div>
       </div>
