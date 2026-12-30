@@ -1,0 +1,14 @@
+name = "cleanpro-chat"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+MODEL = "claude-opus-5-6"
+ALLOWED_ORIGINS = "https://www.cleanpro.ie,https://cleanpro.ie,https://iamkingsleye.github.io"
+
+# 15 messages a minute per visitor
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 15, period = 60 }

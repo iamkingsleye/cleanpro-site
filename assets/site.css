@@ -304,7 +304,7 @@ footer li a:hover{color:#fff;}
 .btn-wa{background:#0B7A43;color:#fff;}
 .btn-wa:hover{background:#086236;}
 .quote-direct a.btn-wa{color:#fff;margin:12px 0;}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;background:#0B7A43;color:#fff;font-weight:700;font-size:14.5px;padding:13px 20px;border-radius:30px;box-shadow:0 8px 24px rgba(11,23,48,.3);}
+.wa-float{position:fixed;left:18px;bottom:18px;z-index:40;background:#0B7A43;color:#fff;font-weight:700;font-size:14.5px;padding:13px 20px;border-radius:30px;box-shadow:0 8px 24px rgba(11,23,48,.3);}
 .wa-float:hover{background:#086236;}
 .photo-field input{padding:9px;background:var(--bg-soft);}
 .photo-note{font-size:13px;margin:8px 0 0;}

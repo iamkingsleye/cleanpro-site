@@ -1,0 +1,30 @@
+{
+  "facts": [
+    "Phone 01 556 3717. WhatsApp 085 202 2044. Email services@cleanpro.ie.",
+    "Address: 77 Camden Street Lower, Dublin 2.",
+    "Open Monday to Saturday 8am to 9pm, Sunday 12pm to 8pm.",
+    "Services: end of tenancy cleaning, after builders cleaning, office cleaning, Airbnb and short-let cleaning, one-off deep cleans, regular home cleaning."
+  ],
+  "faq": [
+    {"q": "How much does a clean cost?", "a": "One-off deep cleans, VAT included: studio from €140, 1 bedroom from €200, 2 bedrooms from €240, 3 bedrooms from €295, 4 bedrooms from €375. For 5 or more bedrooms, ask us for a quote. The final price depends on size and condition. After builders and office cleans are quoted individually.", "keys": ["price", "pricing", "cost", "how much", "rate", "charge", "fee", "cheap", "expensive", "bedroom", "bed", "studio"], "chip": true},
+    {"q": "Is VAT included?", "a": "Yes. The home cleaning prices on this site include VAT.", "keys": ["vat", "tax"]},
+    {"q": "How do I get €15 off?", "a": "Send us photos of each room, using the quote form or WhatsApp, and we take €15 off your first home clean. It doesn't apply to after builders or office cleans. Please keep people and valuables out of the shot.", "keys": ["discount", "15 off", "€15", "offer", "deal", "voucher", "photo", "picture", "video"], "chip": true},
+    {"q": "Can our business get a quote without a walk-through?", "a": "Yes. Send photos or a short video of the space on WhatsApp to 085 202 2044 and we will quote from that.", "keys": ["walk-through", "walkthrough", "walk through", "site visit", "survey", "business", "commercial quote", "office price", "office quote", "office cost"]},
+    {"q": "What are your opening hours?", "a": "We're open Monday to Saturday from 8am to 9pm, and Sunday from 12pm to 8pm.", "keys": ["open", "opening", "hours", "weekend", "saturday", "sunday", "what time", "close"], "chip": true},
+    {"q": "What areas do you cover?", "a": "We clean across Dublin. Tell us your area or Eircode when you book and we'll confirm.", "keys": ["area", "cover", "where", "location", "travel", "address", "based", "eircode"]},
+    {"q": "Are you insured?", "a": "Yes. We have public liability insurance and can send you the certificate.", "keys": ["insured", "insurance", "liability", "certificate"], "chip": true},
+    {"q": "What if I'm not happy with the clean?", "a": "Tell us. If something on the agreed list was missed, we come back and re-clean it for free.", "keys": ["not happy", "unhappy", "missed", "guarantee", "complaint", "complain", "refund", "re-clean", "reclean", "deposit", "landlord", "not satisfied"]},
+    {"q": "Is oven cleaning included?", "a": "Ask for it when you book and we'll include it in the price and the agreed list.", "keys": ["oven", "hob", "cooker"]},
+    {"q": "Do I need to be there?", "a": "Not necessarily. We can arrange access with you, your landlord or your letting agent.", "keys": ["be there", "be home", "at home", "be present", "access", "keys", "key"]},
+    {"q": "Does the property need to be empty for an end of tenancy clean?", "a": "It's best if your belongings are out, so we can reach every surface and inside the cupboards. Landlord's furniture can stay.", "keys": ["empty", "belongings", "furniture", "end of tenancy", "tenancy", "move out", "moving out"]},
+    {"q": "How far ahead should I book?", "a": "As soon as you know your date. The end of the month is a common time to move, so slots can fill up.", "keys": ["ahead", "advance", "notice", "how soon", "same day", "urgent", "last minute", "availability", "available"]},
+    {"q": "Do you take away rubble and building waste?", "a": "No. This service is for cleaning, not waste removal. Your builder should clear rubble and materials before we arrive.", "keys": ["rubble", "waste", "skip", "rubbish", "junk"]},
+    {"q": "Can you remove paint and plaster marks?", "a": "Often, but it depends on the surface. Tell us about them when you ask for a quote and we'll say what can be removed safely.", "keys": ["paint", "plaster", "after builders", "builders", "renovation", "dust"]},
+    {"q": "Do you bring your own products and equipment?", "a": "For office contracts, yes. Both are included in the contract price. For home cleans, ask us when you book.", "keys": ["products", "equipment", "supplies", "hoover", "vacuum", "materials"]},
+    {"q": "Can you clean an office outside working hours?", "a": "Yes. Most of our office contracts run in the evening after staff leave. We can also clean early in the morning or during the day.", "keys": ["office", "out of hours", "outside office", "evening", "after work"]},
+    {"q": "Will we get the same cleaners?", "a": "On office contracts, yes. Each has a fixed crew who learn your site. If someone is away, their cover is shown your site first.", "keys": ["same cleaner", "same person", "same team", "same crew"]},
+    {"q": "Can you clean an Airbnb on the same day guests change over?", "a": "Yes, if there is enough time between check-out and check-in. Send us the booking dates early so we can plan for them.", "keys": ["airbnb", "guest", "short let", "short-let", "turnover", "changeover", "check-in", "check-out"]},
+    {"q": "Do you provide linen?", "a": "We make beds with the linen you supply. If you need linen washed or collected, ask us when you request a quote.", "keys": ["linen", "sheets", "towels", "laundry"]},
+    {"q": "How do I contact you?", "a": "Call 01 556 3717, WhatsApp 085 202 2044 or email services@cleanpro.ie.", "keys": ["contact", "phone", "call", "email", "whatsapp", "number", "human", "speak", "talk", "person"]}
+  ]
+}
