@@ -264,6 +264,8 @@ footer li a:hover{color:#fff;}
 .crumbs a{color:#DCE3F0;text-decoration:underline;}
 .hero.service{padding:64px 0 72px;}
 .facts{background:#fff;border-radius:18px;padding:28px 30px;box-shadow:0 30px 60px rgba(0,0,0,.35);}
+.facts{overflow:hidden;}
+.facts-img{width:calc(100% + 60px);max-width:none;height:220px;object-fit:cover;margin:-28px -30px 24px;}
 .facts h2{font-size:19px;}
 .facts dl{margin:0;}
 .facts div{padding:12px 0;border-top:1px solid var(--line);}
