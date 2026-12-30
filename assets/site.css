@@ -299,3 +299,22 @@ footer li a:hover{color:#fff;}
 @media(max-width:920px){.grid-2,.related{grid-template-columns:1fr;}.hero.service{padding:44px 0 52px;}}
 @media(max-width:480px){.nav{padding:14px 18px;}.nav-phone span{display:none;}.nav-cta{gap:12px;}.nav-cta .btn{padding:10px 14px;font-size:14px;}.form-row{grid-template-columns:1fr;}}
 @media(max-width:920px){.hero.service .hero-grid,.split{grid-template-columns:1fr;gap:36px;}.hero-photo{height:280px;}.split-photo{height:280px;position:static;}.factbar dl{grid-template-columns:1fr 1fr;gap:18px;}}
+
+/* WHATSAPP, PHOTOS, PRICES */
+.btn-wa{background:#0B7A43;color:#fff;}
+.btn-wa:hover{background:#086236;}
+.quote-direct a.btn-wa{color:#fff;margin:12px 0;}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;background:#0B7A43;color:#fff;font-weight:700;font-size:14.5px;padding:13px 20px;border-radius:30px;box-shadow:0 8px 24px rgba(11,23,48,.3);}
+.wa-float:hover{background:#086236;}
+.photo-field input{padding:9px;background:var(--bg-soft);}
+.photo-note{font-size:13px;margin:8px 0 0;}
+.photo-status{font-size:13px;font-weight:700;color:var(--navy);margin:4px 0 0;}
+button:disabled{opacity:.6;cursor:wait;}
+.resi .hero-actions{margin:22px 0 0;}
+.prices{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);}
+.prices caption{text-align:left;font-weight:700;color:var(--navy);padding-bottom:10px;}
+.prices th,.prices td{padding:13px 18px;border-top:1px solid var(--line);font-size:15px;color:var(--navy);}
+.prices th{text-align:left;font-weight:400;}
+.prices td{text-align:right;font-weight:700;}
+footer{padding-bottom:84px;}
+.wa-float[hidden]{display:none;}

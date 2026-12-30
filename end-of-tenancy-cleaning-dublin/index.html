@@ -114,7 +114,7 @@
       <a href="../airbnb-cleaning-dublin/">Airbnb cleaning</a>
     </nav>
     <div class="nav-cta">
-      <a class="nav-phone" href="tel:+35315563717">01 556 3717<span>Mon–Sat, 8am–6pm</span></a>
+      <a class="nav-phone" href="tel:+35315563717">01 556 3717<span>Open 7 days</span></a>
       <a href="#quote" class="btn btn-primary">Get a Quote</a>
     </div>
   </div>
@@ -203,11 +203,13 @@
       <p>Tell us about the property and what you need. We reply within one business day.</p>
       <div class="quote-direct">
         <b>Prefer to talk?</b>
-        <div>Call <a href="tel:+35315563717">01 556 3717</a>, Mon–Sat, 8am–6pm</div>
+        <div>Call <a href="tel:+35315563717">01 556 3717</a></div>
+        <div>Mon–Sat 8am–9pm, Sun 12–8pm</div>
         <div>Email <a href="mailto:services@cleanpro.ie">services@cleanpro.ie</a></div>
+        <a class="btn btn-wa" href="https://wa.me/353852022044?text=Hi%20Cleanpro%2C%20I%20would%20like%20a%20quote%20for%20end%20of%20tenancy%20cleaning.%20I%20can%20send%20photos." target="_blank" rel="noopener">Send photos on WhatsApp</a>
       </div>
     </div>
-    <form class="quote-form" action="https://formsubmit.co/services@cleanpro.ie" method="POST">
+    <form class="quote-form" action="https://formsubmit.co/services@cleanpro.ie" method="POST" enctype="multipart/form-data">
       <input type="hidden" name="_subject" value="End of tenancy cleaning quote request (cleanpro.ie)">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="Service" value="End of tenancy cleaning">
@@ -226,6 +228,14 @@
       </div>
       <div class="form-row full">
         <div><label for="q-notes">Anything else we should know?</label><textarea id="q-notes" name="Notes" rows="3"></textarea></div>
+      </div>
+      <div class="form-row full photo-field">
+        <div>
+          <label for="q-photos">Add photos (optional, up to 6)</label>
+          <input id="q-photos" name="attachment" type="file" accept="image/*" multiple>
+          <p class="photo-note">Photos of each room, the oven and the bathroom get you a faster quote and a photo discount. Please keep people and valuables out of the shot.</p>
+          <p class="photo-status" role="status"></p>
+        </div>
       </div>
       <button type="submit" class="btn btn-primary">Request my quote</button>
       <p class="form-note">We only use your details to prepare your quote.</p>
@@ -284,5 +294,7 @@
     <div class="footer-bottom"><span>&copy; Cleanpro</span><span>Commercial and home cleaning across Dublin</span></div>
   </div>
 </footer>
+<a class="wa-float" href="https://wa.me/353852022044?text=Hi%20Cleanpro%2C%20I%20would%20like%20a%20quote%20for%20end%20of%20tenancy%20cleaning.%20I%20can%20send%20photos." target="_blank" rel="noopener">WhatsApp us</a>
+<script src="../assets/quote.js" defer></script>
 </body>
 </html>
