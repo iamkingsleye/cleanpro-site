@@ -2,7 +2,8 @@
 // To turn on AI answers, set AI_URL to the address of the service in /chat-service.
 (function () {
   var AI_URL = '';
-  var SEND_URL = 'https://formsubmit.co/ajax/services@cleanpro.ie';
+  var SEND_URL = 'https://api.web3forms.com/submit';
+  var FORM_KEY = 'WEB3FORMS_KEY'; // Web3Forms access key. It is public by design.
   var WA = 'https://wa.me/353852022044?text=';
   var SERVICES = ['End of tenancy cleaning', 'After builders cleaning', 'Office cleaning', 'Airbnb cleaning', 'One-off deep clean', 'Regular home cleaning'];
   var SIZES = ['Studio', '1 bedroom', '2 bedrooms', '3 bedrooms', '4 bedrooms', '5 bedrooms or more', 'Office or other'];
@@ -94,7 +95,7 @@
       field('Area or Eircode', el('input', { type: 'text', name: 'Area', required: true, maxLength: 80, value: known.area || '' })),
       field('Date', date), field('Time', time),
       field('Your name', el('input', { type: 'text', name: 'Name', required: true, maxLength: 80, autocomplete: 'name' })),
-      field('Phone', el('input', { type: 'tel', name: 'Phone', required: true, maxLength: 25, pattern: '[0-9+() \\-]{7,25}', title: 'A phone number, such as 085 123 4567', autocomplete: 'tel' })),
+      field('Phone', el('input', { type: 'tel', name: 'Phone', required: true, maxLength: 25, pattern: '[0-9+\\(\\) \\-]{7,25}', title: 'A phone number, such as 085 123 4567', autocomplete: 'tel' })),
       field('Email', el('input', { type: 'email', name: 'Email', required: true, maxLength: 120, autocomplete: 'email' })),
       field('Anything else? (optional)', el('textarea', { name: 'Notes', rows: 2, maxLength: 500, value: known.notes || '' })),
       err, button, el('p', { textContent: 'We only use your details to arrange your clean.' })
@@ -109,7 +110,7 @@
       fetch(SEND_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(Object.assign({ _subject: 'Booking request: ' + d.Service + ', ' + d.Date, _template: 'table', _replyto: d.Email }, d))
+        body: JSON.stringify(Object.assign({ access_key: FORM_KEY, subject: 'Booking request: ' + d.Service + ', ' + d.Date, replyto: d.Email }, d))
       }).then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== 'true') throw new Error('not sent'); }); })
         .then(function () {
           form = null;

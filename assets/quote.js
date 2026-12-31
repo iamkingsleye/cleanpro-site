@@ -56,8 +56,6 @@
       }).then(function () { button.disabled = false; });
     });
 
-    form.addEventListener('submit', function () { input.disabled = !input.files.length; });
-    window.addEventListener('pageshow', function () { input.disabled = false; });
   });
 })();
 
@@ -68,4 +66,60 @@
   new IntersectionObserver(function (e) {
     button.hidden = e[e.length - 1].isIntersecting;
   }).observe(quote);
+})();
+
+// Sends the quote form without leaving the page. If it fails, the customer keeps
+// what they typed and can send it on WhatsApp instead.
+(function () {
+  var HIDE = ['access_key', 'subject', 'botcheck', 'attachment'];
+
+  document.querySelectorAll('.quote-form').forEach(function (form) {
+    var button = form.querySelector('button[type=submit]');
+    var note = document.createElement('div');
+    note.className = 'quote-error';
+    note.setAttribute('role', 'alert');
+    button.before(note);
+
+    function failed(data) {
+      var lines = ['Quote request'];
+      data.forEach(function (v, k) { if (HIDE.indexOf(k) < 0 && String(v).trim()) lines.push(k + ': ' + v); });
+      var p = document.createElement('p'), a = document.createElement('a');
+      p.textContent = 'Your request was not sent. Try again, send it on WhatsApp, or call 01 556 3717.' +
+        (data.has('attachment') ? ' On WhatsApp, please add your photos again.' : '');
+      a.className = 'btn btn-wa';
+      a.href = 'https://wa.me/353852022044?text=' + encodeURIComponent(lines.join('\n'));
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = 'Send it on WhatsApp';
+      note.replaceChildren(p, a);
+      button.disabled = false;
+      button.textContent = 'Try again';
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (button.disabled) return;
+      var data = new FormData(form), photo = data.get('attachment');
+      if (!photo || !photo.size) data.delete('attachment');
+      note.replaceChildren();
+      button.disabled = true;
+      button.textContent = 'Sending…';
+      var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 60000);
+      fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: data, signal: stop.signal })
+        .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== 'true') throw new Error('not sent'); }); })
+        .then(function () {
+          var done = document.createElement('div'), h = document.createElement('h3'), p = document.createElement('p');
+          h.textContent = 'Thanks. We have your request.';
+          p.textContent = 'We will contact you with your quote. If it is urgent, call 01 556 3717.';
+          done.className = 'quote-form';
+          done.tabIndex = -1;
+          done.setAttribute('role', 'status');
+          done.append(h, p);
+          form.replaceWith(done);
+          done.focus();
+        })
+        .catch(function () { failed(data); })
+        .then(function () { clearTimeout(timer); });
+    });
+  });
 })();

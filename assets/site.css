@@ -323,3 +323,5 @@ footer{padding-bottom:84px;}
 .hero-services{display:flex;flex-wrap:wrap;gap:10px;max-width:520px;margin:0 0 28px;}
 .hero-services a{color:#fff;font-size:14.5px;font-weight:600;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:22px;}
 .hero-services a:hover{background:#fff;color:var(--navy);}
+.quote-error p{color:#B3261E;font-size:14px;font-weight:700;margin:8px 0;}
+.quote-error .btn-wa{width:100%;justify-content:center;margin-bottom:8px;}
